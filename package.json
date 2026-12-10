@@ -1,0 +1,9 @@
+{
+  "name": "halfframe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local-first image comparison studio with draggable split, styled captions and hi-res export.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
